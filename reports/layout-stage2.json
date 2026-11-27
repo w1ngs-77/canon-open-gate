@@ -1,0 +1,262 @@
+{
+  "r5c.zip": {
+    "bytes": 92723088,
+    "sha256": "fef13223f4eb993ad12eb8090f6485f05147fc7dfd4190ef4835238066cb3b60",
+    "regions": [
+      {
+        "name": "outer",
+        "start": 0,
+        "end": 256,
+        "sha256": "c8aa4bb66d9f306325b7116aeb504c4853ba574ca71c02dba9ddb997625b646b"
+      },
+      {
+        "name": "descriptor_A",
+        "start": 256,
+        "end": 288,
+        "sha256": "e91a7c4c43ee1eb58848b4c096c56ede3f00b413adbab5a3b2eea630d469f0e8"
+      },
+      {
+        "name": "body_A",
+        "start": 288,
+        "end": 2243104,
+        "sha256": "e83df2c09ebd80e0c72f17ad505b73e27001ec2d714ee18ba9c25516d48d6e0b",
+        "full_windows": 34,
+        "entropy_min": 7.996664258863689,
+        "entropy_max": 7.997631034411249,
+        "literal_counts": {
+          "\u007fELF": 0,
+          "Full Frame 3:2": 0,
+          "Cinema RAW Light": 0
+        }
+      },
+      {
+        "name": "descriptor_B",
+        "start": 2243104,
+        "end": 2243152,
+        "sha256": "9c3b41afc7e1bc043f5d138dc99127d571fbaca2f75f8e98aa79eed6fc5129e4"
+      },
+      {
+        "name": "body_B",
+        "start": 2243152,
+        "end": 92723088,
+        "sha256": "91cec3724041755987874e86776d64c24018bf0dc4a50a4d0f19e2f263fc6b51",
+        "full_windows": 1380,
+        "entropy_min": 7.996391827247274,
+        "entropy_max": 7.997915666882911,
+        "literal_counts": {
+          "\u007fELF": 0,
+          "Full Frame 3:2": 0,
+          "Cinema RAW Light": 0
+        }
+      }
+    ]
+  },
+  "r5.zip": {
+    "bytes": 54609408,
+    "sha256": "7f5efb0dd15c4d36d4c5dbd1b89b474c2fad3e974283bac6396e7a274735891a",
+    "regions": [
+      {
+        "name": "outer",
+        "start": 0,
+        "end": 256,
+        "sha256": "0f9c63e16edbe2668a47989862bcd29a9895731f7052d3ecf64929d0ce6ff79e"
+      },
+      {
+        "name": "descriptor_A",
+        "start": 256,
+        "end": 288,
+        "sha256": "61ec6adeb13cfc46a0f2e72f638294277a6a836796adc7d10ce072fda44d4655"
+      },
+      {
+        "name": "body_A",
+        "start": 288,
+        "end": 3573008,
+        "sha256": "1d009a299b9cfecd2d0e76ccb6c6c1df3bdb5353984462dfaaf3852e4bcc8589",
+        "full_windows": 54,
+        "entropy_min": 7.996625085039218,
+        "entropy_max": 7.997891011760585,
+        "literal_counts": {
+          "\u007fELF": 0,
+          "Full Frame 3:2": 0,
+          "Cinema RAW Light": 0
+        }
+      },
+      {
+        "name": "descriptor_B",
+        "start": 3573008,
+        "end": 3573056,
+        "sha256": "7fe5a7218a0620cd92e49646f0e217574d77907054d68d5f114d521c038380ae"
+      },
+      {
+        "name": "body_B",
+        "start": 3573056,
+        "end": 54609408,
+        "sha256": "502f41d4040f939c3925b9d16ed1f370b9917ab8098c9cdf3144c4ee64466aa0",
+        "full_windows": 778,
+        "entropy_min": 7.996437212688207,
+        "entropy_max": 7.997917138286423,
+        "literal_counts": {
+          "\u007fELF": 0,
+          "Full Frame 3:2": 0,
+          "Cinema RAW Light": 0
+        }
+      }
+    ]
+  },
+  "r6iii.zip": {
+    "bytes": 66334448,
+    "sha256": "5b9dc299cdef468e9a5c432d00fa977216b08647af1e0ad9144fbdd1a53668cd",
+    "regions": [
+      {
+        "name": "outer",
+        "start": 0,
+        "end": 256,
+        "sha256": "c43867e5b05c40f353cf60b3c61d051d68cc081f064df89d19511052549b5049"
+      },
+      {
+        "name": "descriptor_A",
+        "start": 256,
+        "end": 288,
+        "sha256": "c87efea733dac9a43657886f8567fb573f0bc702f05b68954d35c49f553dfd87"
+      },
+      {
+        "name": "body_A",
+        "start": 288,
+        "end": 5731824,
+        "sha256": "184f9299c52557e269dbf96c48896cf6f3b83bb43c79efbd875684e13bf47cb5",
+        "full_windows": 87,
+        "entropy_min": 7.996524051261324,
+        "entropy_max": 7.997679204489307,
+        "literal_counts": {
+          "\u007fELF": 0,
+          "Full Frame 3:2": 0,
+          "Cinema RAW Light": 0
+        }
+      },
+      {
+        "name": "descriptor_B",
+        "start": 5731824,
+        "end": 5731872,
+        "sha256": "ffd923731934dd7394a293fc99aa606e47966738cafc3aea914926eaf5447e2f"
+      },
+      {
+        "name": "body_B",
+        "start": 5731872,
+        "end": 66334448,
+        "sha256": "52050a792587c082cfe097c750f60882e5b537396fbd527fde29ff01750419ce",
+        "full_windows": 924,
+        "entropy_min": 7.996259491003615,
+        "entropy_max": 7.9978571875516,
+        "literal_counts": {
+          "\u007fELF": 0,
+          "Full Frame 3:2": 0,
+          "Cinema RAW Light": 0
+        }
+      }
+    ]
+  },
+  "c400-1051.zip": {
+    "bytes": 99116352,
+    "sha256": "077de1572e27942ff956d8a55ea89936a4d5811b14d5e7584b1b3d8d5eef9b4d",
+    "regions": [
+      {
+        "name": "outer",
+        "start": 0,
+        "end": 256,
+        "sha256": "adeb07e7f0f1725bd8fac9c3587e0b0514a0f8eb2b30b46610c00b83ee22dc2b"
+      },
+      {
+        "name": "descriptor_A",
+        "start": 256,
+        "end": 288,
+        "sha256": "6930288ad061ad659feac745088e237df35bc386a27c7e396e3ce68de32a2e98"
+      },
+      {
+        "name": "body_A",
+        "start": 288,
+        "end": 2481344,
+        "sha256": "170aae5065104f0d5b701c87757df522d046ffe323233f6a35751c143ea13a24",
+        "full_windows": 37,
+        "entropy_min": 7.996454948202267,
+        "entropy_max": 7.997619687784111,
+        "literal_counts": {
+          "\u007fELF": 0,
+          "Full Frame 3:2": 0,
+          "Cinema RAW Light": 0
+        }
+      },
+      {
+        "name": "descriptor_B",
+        "start": 2481344,
+        "end": 2481392,
+        "sha256": "f305ddc5f700dde23a54e0cbb8a7b073f7c79c528f3da2770b9060603fa49c83"
+      },
+      {
+        "name": "body_B",
+        "start": 2481392,
+        "end": 99116352,
+        "sha256": "0d564b669fea17d3563429733adab5f32376c730788ffc750914c467d6f7158d",
+        "full_windows": 1474,
+        "entropy_min": 7.996325429379231,
+        "entropy_max": 7.997970609748074,
+        "literal_counts": {
+          "\u007fELF": 0,
+          "Full Frame 3:2": 0,
+          "Cinema RAW Light": 0
+        }
+      }
+    ]
+  },
+  "c400-later.zip": {
+    "bytes": 100798272,
+    "sha256": "19d0e595d8ecf66e696801e8ba9ed8f6175eae446f3e8859e452fa6c7ace1acb",
+    "regions": [
+      {
+        "name": "outer",
+        "start": 0,
+        "end": 256,
+        "sha256": "a4c219e440cc6dc21d7f3e9f9bed0dd8d04202fb26844e1c1d198a743cc173fb"
+      },
+      {
+        "name": "descriptor_A",
+        "start": 256,
+        "end": 288,
+        "sha256": "95913a3b3a27f012a271e120caca6a262a32c2110c6d9177695347caad5e401e"
+      },
+      {
+        "name": "body_A",
+        "start": 288,
+        "end": 2491008,
+        "sha256": "f51b273b05ca35075bdf0fdcf97e0dd9144e5c8b60beecbb33888a987d48ef57",
+        "full_windows": 38,
+        "entropy_min": 7.996198697365606,
+        "entropy_max": 7.997582498658262,
+        "literal_counts": {
+          "\u007fELF": 0,
+          "Full Frame 3:2": 0,
+          "Cinema RAW Light": 0
+        }
+      },
+      {
+        "name": "descriptor_B",
+        "start": 2491008,
+        "end": 2491056,
+        "sha256": "6d1fac7d1762d38e11b3c8ceafda6784193200e9911f144720e5c8cd4cec59df"
+      },
+      {
+        "name": "body_B",
+        "start": 2491056,
+        "end": 100798272,
+        "sha256": "f949ac3b89577e39c24c7426d4cb0978125663f325c9d9627d95f298058a976e",
+        "full_windows": 1500,
+        "entropy_min": 7.9961831180100775,
+        "entropy_max": 7.997959504086514,
+        "literal_counts": {
+          "\u007fELF": 0,
+          "Full Frame 3:2": 0,
+          "Cinema RAW Light": 0
+        }
+      }
+    ]
+  }
+}

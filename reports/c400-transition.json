@@ -1,0 +1,57 @@
+{
+  "files": [
+    "c400-1031.zip",
+    "c400-1051.zip"
+  ],
+  "sha256": [
+    "bee6fe3c7a7f2dd8bc37fb4aef71417fe617bd8244a20962323e0206b3703eeb",
+    "077de1572e27942ff956d8a55ea89936a4d5811b14d5e7584b1b3d8d5eef9b4d"
+  ],
+  "regions": [
+    {
+      "name": "outer",
+      "old_bytes": 256,
+      "new_bytes": 256,
+      "delta": 0,
+      "common_unique_aligned_pages": 0,
+      "identical_bytes_at_same_offset": 112,
+      "overlap": 256
+    },
+    {
+      "name": "descriptor_A",
+      "old_bytes": 32,
+      "new_bytes": 32,
+      "delta": 0,
+      "common_unique_aligned_pages": 0,
+      "identical_bytes_at_same_offset": 22,
+      "overlap": 32
+    },
+    {
+      "name": "body_A",
+      "old_bytes": 2479520,
+      "new_bytes": 2481056,
+      "delta": 1536,
+      "common_unique_aligned_pages": 0,
+      "identical_bytes_at_same_offset": 9706,
+      "overlap": 2479520
+    },
+    {
+      "name": "descriptor_B",
+      "old_bytes": 48,
+      "new_bytes": 48,
+      "delta": 0,
+      "common_unique_aligned_pages": 0,
+      "identical_bytes_at_same_offset": 24,
+      "overlap": 48
+    },
+    {
+      "name": "body_B",
+      "old_bytes": 96440304,
+      "new_bytes": 96634960,
+      "delta": 194656,
+      "common_unique_aligned_pages": 0,
+      "identical_bytes_at_same_offset": 377853,
+      "overlap": 96440304
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "file": "A_0006C039H251103_110330IM_CANON.prefix",
+    "sha256": "0832c45ef029d1a43e817b043a8a05706fd26c45fc3de2c1233b9d7e4956ef41",
+    "stream": {
+      "codec_tag_string": "hvc1",
+      "profile": "Rext",
+      "level": 150,
+      "pix_fmt": "yuv422p10le",
+      "sample_aspect_ratio": null,
+      "display_aspect_ratio": null,
+      "time_base": "1/30000",
+      "r_frame_rate": "30000/1001",
+      "color_range": "pc",
+      "color_space": "bt709",
+      "color_transfer": null,
+      "color_primaries": null,
+      "extradata_size": 201
+    },
+    "syntax": {
+      "general_profile_space": 0,
+      "general_tier_flag": 1,
+      "general_profile_idc": 4,
+      "general_progressive_source_flag": 1,
+      "general_interlaced_source_flag": 0,
+      "general_non_packed_constraint_flag": 0,
+      "general_frame_only_constraint_flag": 1,
+      "general_max_12bit_constraint_flag": 1,
+      "general_max_10bit_constraint_flag": 1,
+      "general_max_8bit_constraint_flag": 0,
+      "general_max_422chroma_constraint_flag": 1,
+      "general_max_420chroma_constraint_flag": 0,
+      "general_max_monochrome_constraint_flag": 0,
+      "general_intra_constraint_flag": 0,
+      "general_one_picture_only_constraint_flag": 0,
+      "general_lower_bit_rate_constraint_flag": 1,
+      "general_reserved_zero_34bits": 0,
+      "general_inbld_flag": 0,
+      "general_level_idc": 150,
+      "bit_depth_luma_minus8": 2,
+      "bit_depth_chroma_minus8": 2,
+      "vui_parameters_present_flag": 1,
+      "vui_timing_info_present_flag": 0
+    },
+    "hvcc": {
+      "array_counts": {
+        "32": 1,
+        "33": 1,
+        "34": 1
+      },
+      "level_idc": 150,
+      "tier": 1,
+      "profile_idc": 4,
+      "length_size": 4
+    },
+    "coded": [
+      3840,
+      2160
+    ],
+    "decoded": [
+      3840,
+      2160
+    ],
+    "min_cb": 8,
+    "ctu": 32,
+    "target_minimum_coded_height": 2736,
+    "first_packet": [
+      {
+        "codec_type": "video",
+        "stream_index": 0,
+        "pts": 2002,
+        "pts_time": "0.066733",
+        "dts": -1001,
+        "dts_time": "-0.033367",
+        "duration": 1001,
+        "duration_time": "0.033367",
+        "size": "3124904",
+        "pos": "550891",
+        "flags": "K__"
+      }
+    ]
+  },
+  {
+    "file": "A_0006C043H260222_211632NZ_CANON.prefix",
+    "sha256": "2f5754a54129a747cdb66aeb53f671389c8b6a43e2f255af843da49e89915b1b",
+    "stream": {
+      "codec_tag_string": "hvc1",
+      "profile": "Rext",
+      "level": 150,
+      "pix_fmt": "yuv422p10le",
+      "sample_aspect_ratio": null,
+      "display_aspect_ratio": null,
+      "time_base": "1/30000",
+      "r_frame_rate": "30000/1001",
+      "color_range": "pc",
+      "color_space": "bt709",
+      "color_transfer": null,
+      "color_primaries": null,
+      "extradata_size": 201
+    },
+    "syntax": {
+      "general_profile_space": 0,
+      "general_tier_flag": 1,
+      "general_profile_idc": 4,
+      "general_progressive_source_flag": 1,
+      "general_interlaced_source_flag": 0,
+      "general_non_packed_constraint_flag": 0,
+      "general_frame_only_constraint_flag": 1,
+      "general_max_12bit_constraint_flag": 1,
+      "general_max_10bit_constraint_flag": 1,
+      "general_max_8bit_constraint_flag": 0,
+      "general_max_422chroma_constraint_flag": 1,
+      "general_max_420chroma_constraint_flag": 0,
+      "general_max_monochrome_constraint_flag": 0,
+      "general_intra_constraint_flag": 0,
+      "general_one_picture_only_constraint_flag": 0,
+      "general_lower_bit_rate_constraint_flag": 1,
+      "general_reserved_zero_34bits": 0,
+      "general_inbld_flag": 0,
+      "general_level_idc": 150,
+      "bit_depth_luma_minus8": 2,
+      "bit_depth_chroma_minus8": 2,
+      "vui_parameters_present_flag": 1,
+      "vui_timing_info_present_flag": 0
+    },
+    "hvcc": {
+      "array_counts": {
+        "32": 1,
+        "33": 1,
+        "34": 1
+      },
+      "level_idc": 150,
+      "tier": 1,
+      "profile_idc": 4,
+      "length_size": 4
+    },
+    "coded": [
+      3840,
+      2160
+    ],
+    "decoded": [
+      3840,
+      2160
+    ],
+    "min_cb": 8,
+    "ctu": 32,
+    "target_minimum_coded_height": 2736,
+    "first_packet": [
+      {
+        "codec_type": "video",
+        "stream_index": 0,
+        "pts": 2002,
+        "pts_time": "0.066733",
+        "dts": -1001,
+        "dts_time": "-0.033367",
+        "duration": 1001,
+        "duration_time": "0.033367",
+        "size": "3114345",
+        "pos": "550959",
+        "flags": "K__"
+      }
+    ]
+  }
+]

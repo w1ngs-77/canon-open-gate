@@ -1,0 +1,142 @@
+[
+  {
+    "file": "A.bin",
+    "sha256": "91f796b1ef99c5391a4e1a2f3c5d64471290b642e272965201e7c7bb1bdac3be",
+    "stream": {
+      "codec_tag_string": "[0][0][0][0]",
+      "profile": "Rext",
+      "level": 120,
+      "pix_fmt": "yuv422p10le",
+      "sample_aspect_ratio": null,
+      "display_aspect_ratio": null,
+      "time_base": "1/1200000",
+      "r_frame_rate": "1200000/1",
+      "color_range": "tv",
+      "color_space": null,
+      "color_transfer": null,
+      "color_primaries": null,
+      "extradata_size": 103
+    },
+    "syntax": {
+      "general_profile_space": 0,
+      "general_tier_flag": 0,
+      "general_profile_idc": 4,
+      "general_progressive_source_flag": 0,
+      "general_interlaced_source_flag": 0,
+      "general_non_packed_constraint_flag": 0,
+      "general_frame_only_constraint_flag": 0,
+      "general_max_12bit_constraint_flag": 1,
+      "general_max_10bit_constraint_flag": 1,
+      "general_max_8bit_constraint_flag": 0,
+      "general_max_422chroma_constraint_flag": 1,
+      "general_max_420chroma_constraint_flag": 0,
+      "general_max_monochrome_constraint_flag": 0,
+      "general_intra_constraint_flag": 0,
+      "general_one_picture_only_constraint_flag": 0,
+      "general_lower_bit_rate_constraint_flag": 1,
+      "general_reserved_zero_34bits": 0,
+      "general_inbld_flag": 0,
+      "general_level_idc": 120,
+      "conf_win_left_offset": 0,
+      "conf_win_right_offset": 0,
+      "conf_win_top_offset": 0,
+      "conf_win_bottom_offset": 0,
+      "bit_depth_luma_minus8": 2,
+      "bit_depth_chroma_minus8": 2,
+      "vui_parameters_present_flag": 0
+    },
+    "hvcc": null,
+    "coded": [
+      1920,
+      1080
+    ],
+    "decoded": [
+      1920,
+      1080
+    ],
+    "min_cb": 8,
+    "ctu": 64,
+    "target_minimum_coded_height": 2736,
+    "first_packet": [
+      {
+        "codec_type": "video",
+        "stream_index": 0,
+        "duration": 48000,
+        "duration_time": "0.040000",
+        "size": "633494",
+        "pos": "0",
+        "flags": "K__"
+      }
+    ]
+  },
+  {
+    "file": "B.bin",
+    "sha256": "57f4ad77560ad1698218b181f09fa42059a45408e285283ab49ef74dad2f796c",
+    "stream": {
+      "codec_tag_string": "[0][0][0][0]",
+      "profile": "Rext",
+      "level": 120,
+      "pix_fmt": "yuv422p10le",
+      "sample_aspect_ratio": null,
+      "display_aspect_ratio": null,
+      "time_base": "1/1200000",
+      "r_frame_rate": "1200000/1",
+      "color_range": "tv",
+      "color_space": null,
+      "color_transfer": null,
+      "color_primaries": null,
+      "extradata_size": 103
+    },
+    "syntax": {
+      "general_profile_space": 0,
+      "general_tier_flag": 0,
+      "general_profile_idc": 4,
+      "general_progressive_source_flag": 0,
+      "general_interlaced_source_flag": 0,
+      "general_non_packed_constraint_flag": 0,
+      "general_frame_only_constraint_flag": 0,
+      "general_max_12bit_constraint_flag": 1,
+      "general_max_10bit_constraint_flag": 1,
+      "general_max_8bit_constraint_flag": 0,
+      "general_max_422chroma_constraint_flag": 1,
+      "general_max_420chroma_constraint_flag": 0,
+      "general_max_monochrome_constraint_flag": 0,
+      "general_intra_constraint_flag": 0,
+      "general_one_picture_only_constraint_flag": 0,
+      "general_lower_bit_rate_constraint_flag": 1,
+      "general_reserved_zero_34bits": 0,
+      "general_inbld_flag": 0,
+      "general_level_idc": 120,
+      "conf_win_left_offset": 0,
+      "conf_win_right_offset": 0,
+      "conf_win_top_offset": 0,
+      "conf_win_bottom_offset": 0,
+      "bit_depth_luma_minus8": 2,
+      "bit_depth_chroma_minus8": 2,
+      "vui_parameters_present_flag": 0
+    },
+    "hvcc": null,
+    "coded": [
+      2560,
+      1600
+    ],
+    "decoded": [
+      2560,
+      1600
+    ],
+    "min_cb": 8,
+    "ctu": 64,
+    "target_minimum_coded_height": 2736,
+    "first_packet": [
+      {
+        "codec_type": "video",
+        "stream_index": 0,
+        "duration": 48000,
+        "duration_time": "0.040000",
+        "size": "1116804",
+        "pos": "0",
+        "flags": "K__"
+      }
+    ]
+  }
+]

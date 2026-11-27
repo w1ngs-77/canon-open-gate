@@ -1,0 +1,337 @@
+{
+  "1IpF7AvD5LBnyC5A8igD1iwIigTKDVWHF": {
+    "prefix_sha256": "a6ce3480a0b67cb98cf7d1cec13b570ea7f5c3e1d42f18a11b2909b6ac2c0494",
+    "prefix_bytes": 1048576,
+    "moov": [
+      24,
+      29352
+    ],
+    "raw": [
+      {
+        "craw_offset": 18065,
+        "cmp1_offset": 18155,
+        "display": [
+          6000,
+          3164
+        ],
+        "raw_and_tile": [
+          6024,
+          3184,
+          6024,
+          3184
+        ],
+        "precision_field": 12,
+        "samples": 1344,
+        "min_bytes": 4401808,
+        "max_bytes": 4500040
+      }
+    ],
+    "streams": [
+      {
+        "codec_tag_string": "CRAW",
+        "width": 6000,
+        "height": 3164,
+        "r_frame_rate": "50/1",
+        "nb_frames": "1344"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1290240"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1290240"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1290240"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1290240"
+      },
+      {
+        "codec_tag_string": "tmcd",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1344"
+      },
+      {
+        "codec_tag_string": "CTMD",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1344"
+      }
+    ]
+  },
+  "1JGpNOpHg7g_aQ3ackLzNrL25_sYxN3HV": {
+    "prefix_sha256": "03e6ecca5d7d7ec89be146182f2fae00e9919520ca08c2478cf6638281fcd261",
+    "prefix_bytes": 1048576,
+    "moov": [
+      24,
+      30200
+    ],
+    "raw": [
+      {
+        "craw_offset": 19225,
+        "cmp1_offset": 19315,
+        "display": [
+          8192,
+          4320
+        ],
+        "raw_and_tile": [
+          8224,
+          4336,
+          8224,
+          4336
+        ],
+        "precision_field": 12,
+        "samples": 1296,
+        "min_bytes": 5225496,
+        "max_bytes": 5386032
+      }
+    ],
+    "streams": [
+      {
+        "codec_tag_string": "CRAW",
+        "width": 8192,
+        "height": 4320,
+        "r_frame_rate": "50/1",
+        "nb_frames": "1296"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1244160"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1244160"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1244160"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1244160"
+      },
+      {
+        "codec_tag_string": "tmcd",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1296"
+      },
+      {
+        "codec_tag_string": "CTMD",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1296"
+      }
+    ]
+  },
+  "1Ky9ikUQOfsB2B1EWXAIdSLJhwMQfRCTb": {
+    "prefix_sha256": "6ac7b78f4b9f72533eb4d443dec128badeaf2c6c517887ebba989a8ce89c54c6",
+    "prefix_bytes": 1048576,
+    "moov": [
+      24,
+      29576
+    ],
+    "raw": [
+      {
+        "craw_offset": 19057,
+        "cmp1_offset": 19147,
+        "display": [
+          8192,
+          4320
+        ],
+        "raw_and_tile": [
+          8224,
+          4336,
+          8224,
+          4336
+        ],
+        "precision_field": 12,
+        "samples": 1224,
+        "min_bytes": 5253568,
+        "max_bytes": 5437888
+      }
+    ],
+    "streams": [
+      {
+        "codec_tag_string": "CRAW",
+        "width": 8192,
+        "height": 4320,
+        "r_frame_rate": "50/1",
+        "nb_frames": "1224"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1175040"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1175040"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1175040"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1175040"
+      },
+      {
+        "codec_tag_string": "tmcd",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1224"
+      },
+      {
+        "codec_tag_string": "CTMD",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1224"
+      }
+    ]
+  },
+  "1ajRWL1nUWzdaMYql92dDesBbziMta9KC": {
+    "prefix_sha256": "0a3b7040c37796f4cfb459723b29d13bf5c4c26417b05f475ba5dbb803a17ec9",
+    "prefix_bytes": 1048576,
+    "moov": [
+      24,
+      36784
+    ],
+    "raw": [
+      {
+        "craw_offset": 20489,
+        "cmp1_offset": 20579,
+        "display": [
+          8192,
+          4320
+        ],
+        "raw_and_tile": [
+          8224,
+          4336,
+          8224,
+          4336
+        ],
+        "precision_field": 12,
+        "samples": 2136,
+        "min_bytes": 5228832,
+        "max_bytes": 5446056
+      }
+    ],
+    "streams": [
+      {
+        "codec_tag_string": "CRAW",
+        "width": 8192,
+        "height": 4320,
+        "r_frame_rate": "50/1",
+        "nb_frames": "2136"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "2050560"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "2050560"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "2050560"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "2050560"
+      },
+      {
+        "codec_tag_string": "tmcd",
+        "r_frame_rate": "0/0",
+        "nb_frames": "2136"
+      },
+      {
+        "codec_tag_string": "CTMD",
+        "r_frame_rate": "0/0",
+        "nb_frames": "2136"
+      }
+    ]
+  },
+  "1feORbOW5CZSu9KLYPQqhc_L4Ftyedeun": {
+    "prefix_sha256": "ce15b2fc6c91fdececc3beff46740fc248a3e8ebcc2b1fdf50aa0af375f22a8a",
+    "prefix_bytes": 1048576,
+    "moov": [
+      24,
+      30848
+    ],
+    "raw": [
+      {
+        "craw_offset": 17889,
+        "cmp1_offset": 17979,
+        "display": [
+          6000,
+          3164
+        ],
+        "raw_and_tile": [
+          6024,
+          3184,
+          6024,
+          3184
+        ],
+        "precision_field": 12,
+        "samples": 1608,
+        "min_bytes": 4403472,
+        "max_bytes": 4500184
+      }
+    ],
+    "streams": [
+      {
+        "codec_tag_string": "CRAW",
+        "width": 6000,
+        "height": 3164,
+        "r_frame_rate": "50/1",
+        "nb_frames": "1608"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1543680"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1543680"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1543680"
+      },
+      {
+        "codec_tag_string": "in24",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1543680"
+      },
+      {
+        "codec_tag_string": "tmcd",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1608"
+      },
+      {
+        "codec_tag_string": "CTMD",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1608"
+      }
+    ]
+  }
+}

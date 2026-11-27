@@ -1,0 +1,5 @@
+*.FIR
+*.fir
+*.zip
+*.dmg
+__pycache__/

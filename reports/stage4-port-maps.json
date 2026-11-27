@@ -1,0 +1,30 @@
+{
+  "input_sha256": [
+    "82a60a052b29e1642b48f69240641b7f8aefd867ddcdd0df1cf21888e726fdac",
+    "d9ce238a4c1afa1d0a412a169c87039e09b305377e22dc59584f5f5e5c3e5d06"
+  ],
+  "counts": [
+    85,
+    15
+  ],
+  "shared": 14,
+  "same": 2,
+  "different": [
+    "DryosDebugMsg",
+    "XimrExe",
+    "_malloc",
+    "bzero32",
+    "create_init_task",
+    "dcache_clean",
+    "give_semaphore",
+    "icache_invalidate",
+    "msleep",
+    "take_semaphore",
+    "task_create",
+    "vsnprintf"
+  ],
+  "equal": [
+    "cstart",
+    "init_task"
+  ]
+}

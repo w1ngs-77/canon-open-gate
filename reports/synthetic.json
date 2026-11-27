@@ -1,0 +1,46 @@
+{
+  "first": {
+    "file": "before.bin",
+    "bytes": 13,
+    "sha256": "3876fa66bd195e699e53a48d43002786d3d4c20655ef09bb806ef1e80beda206",
+    "candidates": [
+      {
+        "offset": 9,
+        "size": [
+          8192,
+          4320
+        ],
+        "layout": "<HH",
+        "field_sha256": "a924bdfcdfb185c2ae061b368c5046f5cc1b57a6d0e034e3c298363a19d19890",
+        "status": "literal only"
+      }
+    ]
+  },
+  "second": {
+    "file": "after.bin",
+    "bytes": 13,
+    "sha256": "6a3474d3f59ee5ae5d09d6d881c4d92104eb9fb9f4c1b1822c08d7b9a0267ed3",
+    "candidates": [
+      {
+        "offset": 9,
+        "size": [
+          8192,
+          5464
+        ],
+        "layout": "<HH",
+        "field_sha256": "ed026f3383fa4bdd4dbbee29e691656596c0fef31459d36d2c65485bbc871aec",
+        "status": "literal only"
+      }
+    ]
+  },
+  "changed_aligned_blocks": [
+    {
+      "offset": 0,
+      "old_bytes": 13,
+      "new_bytes": 13,
+      "old_sha256": "3876fa66bd195e699e53a48d43002786d3d4c20655ef09bb806ef1e80beda206",
+      "new_sha256": "6a3474d3f59ee5ae5d09d6d881c4d92104eb9fb9f4c1b1822c08d7b9a0267ed3"
+    }
+  ],
+  "block_bytes": 65536
+}

@@ -1,0 +1,258 @@
+[
+  {
+    "archive": "c400-1051.zip",
+    "sha256": "eb02c1f3172dc55c532e667bfb50ac6af408c87760b50193fd12acece92574af",
+    "members": [
+      {
+        "name": "c400-v1051-win/EOS C400_Firmware Update Procedure_EN.pdf",
+        "bytes": 98991,
+        "sha256": "3164682f4b29c6044261eb644351e1d46b4cbd1d0081c6a610b5e6a4c7df3c6a"
+      },
+      {
+        "name": "c400-v1051-win/EOS C400_Firmware Update Procedure_ES.pdf",
+        "bytes": 158944,
+        "sha256": "2417b58bacf742f2369103571f95b94c2a9044f25dbb72850945dc339c06c248"
+      },
+      {
+        "name": "c400-v1051-win/EOS C400_Firmware Update Procedure_FR.pdf",
+        "bytes": 109241,
+        "sha256": "df5b60c7137886d8f8318c30d2f59bd0bfa099afe469b68f62f8e0c83da454e8"
+      },
+      {
+        "name": "c400-v1051-win/EOS C400_Firmware Update Procedure_JP.pdf",
+        "bytes": 182636,
+        "sha256": "46459d70606624733d8780573fda2a74f4d32c698fd51a2e6db202c73e2ab44d"
+      },
+      {
+        "name": "c400-v1051-win/EOS C400_Firmware Update Procedure_ZH.pdf",
+        "bytes": 157385,
+        "sha256": "b95faf501a7a4c73a3e6d0c0d0549854d3ca00fe38ee5f054bc88f4f9481931b"
+      },
+      {
+        "name": "c400-v1051-win/eosc400-ossinfo.pdf",
+        "bytes": 520222,
+        "sha256": "1115b94a225b167341f50d0146a82ccbeae76464126ac7f4c583194fabfd69ca"
+      },
+      {
+        "name": "c400-v1051-win/VUA6.FIR",
+        "bytes": 99116352,
+        "sha256": "077de1572e27942ff956d8a55ea89936a4d5811b14d5e7584b1b3d8d5eef9b4d"
+      }
+    ],
+    "firmware": [
+      {
+        "file": "VUA6.FIR",
+        "bytes": 99116352,
+        "sha256": "077de1572e27942ff956d8a55ea89936a4d5811b14d5e7584b1b3d8d5eef9b4d",
+        "candidates": [],
+        "middle_64KiB_entropy_bits": 7.997214677462465,
+        "prefix_hex": "24020040000000000000000000000000312e302e352e322e352e330000000000a1dfae0e0001000020010000ffffffff"
+      }
+    ]
+  },
+  {
+    "archive": "c400-later.zip",
+    "sha256": "5398d76cd4be87066778b89cb972e6cc689586dddfac909068268d90763138ca",
+    "members": [
+      {
+        "name": "c400-v1081-win/EOS C400_Firmware Update Procedure_EN.pdf",
+        "bytes": 176010,
+        "sha256": "d7ee8a74ac214388c62164fd2748e0986bc50a88f5d5dd3d1ea61f5aacb325b2"
+      },
+      {
+        "name": "c400-v1081-win/EOS C400_Firmware Update Procedure_ES.pdf",
+        "bytes": 243590,
+        "sha256": "9d636bc23d63455b72fadd2c50dedf84f752be40667a3ba98c97b732f06ef754"
+      },
+      {
+        "name": "c400-v1081-win/EOS C400_Firmware Update Procedure_FR.pdf",
+        "bytes": 177116,
+        "sha256": "64776e43e0e66d6ef0c8e6ae99fdf894c6bd96626cdf0e0f9e1a04583d9a56af"
+      },
+      {
+        "name": "c400-v1081-win/EOS C400_Firmware Update Procedure_JP.pdf",
+        "bytes": 354950,
+        "sha256": "099071b07bdeda56fe57e513e17e97e8b1c1d378a3883779d6d0b1d2fa904006"
+      },
+      {
+        "name": "c400-v1081-win/EOS C400_Firmware Update Procedure_ZH.pdf",
+        "bytes": 272848,
+        "sha256": "47a421a639b765b383e6bf2c6f57412520808a073a8f0b1efc62a29cb58a5139"
+      },
+      {
+        "name": "c400-v1081-win/eosc400-ossinfo.pdf",
+        "bytes": 530932,
+        "sha256": "e94ccb1cf38c5f44d3bb27555268b354c91e8552427a73d12abbd646dcc3b190"
+      },
+      {
+        "name": "c400-v1081-win/VUA9.FIR",
+        "bytes": 100798272,
+        "sha256": "19d0e595d8ecf66e696801e8ba9ed8f6175eae446f3e8859e452fa6c7ace1acb"
+      }
+    ],
+    "firmware": [
+      {
+        "file": "VUA9.FIR",
+        "bytes": 100798272,
+        "sha256": "19d0e595d8ecf66e696801e8ba9ed8f6175eae446f3e8859e452fa6c7ace1acb",
+        "candidates": [],
+        "middle_64KiB_entropy_bits": 7.99714936288472,
+        "prefix_hex": "24020040000000000000000000000000312e302e382e322e372e370000000000f0be07020001000020010000ffffffff"
+      }
+    ]
+  },
+  {
+    "archive": "r5.zip",
+    "sha256": "91f26b834613a2bcab3253eabb6c60ce69853c7e537291feb27f2291094dc166",
+    "members": [
+      {
+        "name": "update-procedure-pdf/camera-firmwareupdate-en.pdf",
+        "bytes": 361900,
+        "sha256": "e88378c6f5001c80ecaf1d9416b04a34413bf9a4ad5b9bf00b7e7c51fbb9cdda"
+      },
+      {
+        "name": "update-procedure-pdf/camera-firmwareupdate-fr.pdf",
+        "bytes": 453058,
+        "sha256": "531a3e85a662492e3568d122fed5fc062c13f9ce2fa45e8febfe5b0e3932f04a"
+      },
+      {
+        "name": "update-procedure-pdf/camera-firmwareupdate-jp.pdf",
+        "bytes": 877538,
+        "sha256": "d59c2a2fb5fcb36a4c01b8fcaa5268a39ce6f076c85233345f01855296d29126"
+      },
+      {
+        "name": "update-procedure-pdf/camera-firmwareupdate-sp.pdf",
+        "bytes": 411962,
+        "sha256": "1c3294db34532e01a54ec42b9461eb3fa8e331794b6593b85b122858f2e0c77e"
+      },
+      {
+        "name": "update-procedure-pdf/camera-firmwareupdate-zh.pdf",
+        "bytes": 481004,
+        "sha256": "cabc3e788d124d627128ae913abf8fb7a5a25c5e052efc040937641f614b4993"
+      },
+      {
+        "name": "EOSR5221.FIR",
+        "bytes": 54609408,
+        "sha256": "7f5efb0dd15c4d36d4c5dbd1b89b474c2fad3e974283bac6396e7a274735891a"
+      }
+    ],
+    "firmware": [
+      {
+        "file": "EOSR5221.FIR",
+        "bytes": 54609408,
+        "sha256": "7f5efb0dd15c4d36d4c5dbd1b89b474c2fad3e974283bac6396e7a274735891a",
+        "candidates": [],
+        "middle_64KiB_entropy_bits": 7.997151851673001,
+        "prefix_hex": "21040080000000000000000000000000322e322e310000000000000000000000e8eaf8600001000020010000ffffffff"
+      }
+    ]
+  },
+  {
+    "archive": "r5c.zip",
+    "sha256": "4292a4e9e701384f9e8c3572cd71d4b9132be85c84d64474437cac47e8883804",
+    "members": [
+      {
+        "name": "r5c-v1131-win/EOS R5 C_Firmware Update Procedure_EN.pdf",
+        "bytes": 174378,
+        "sha256": "69a9471556b1f55118f99e3d24760b0067f3fb259435a4a1da764d0593b4a9a5"
+      },
+      {
+        "name": "r5c-v1131-win/EOS R5 C_Firmware Update Procedure_ES.pdf",
+        "bytes": 156460,
+        "sha256": "1c7aa320e9f0ea4a8ff0b2291cce2cd4211ffd225743975e1d2d5aa2a573325b"
+      },
+      {
+        "name": "r5c-v1131-win/EOS R5 C_Firmware Update Procedure_FR.pdf",
+        "bytes": 127160,
+        "sha256": "4a8ca8eee79735339ec190028af4016667340d20df12b49c91cc63244af5aa09"
+      },
+      {
+        "name": "r5c-v1131-win/EOS R5 C_Firmware Update Procedure_JP.pdf",
+        "bytes": 265441,
+        "sha256": "a8c6ad1ce676dd631ead45c574797033331e3a1cff0620af0e94fc144cc9ee4c"
+      },
+      {
+        "name": "r5c-v1131-win/EOS R5 C_Firmware Update Procedure_ZH.pdf",
+        "bytes": 206631,
+        "sha256": "626ade593744ceb79252ceac7df43d26b949029faeb612d3dc33d924600eca10"
+      },
+      {
+        "name": "r5c-v1131-win/eosr5c-ossinfo.pdf",
+        "bytes": 133005,
+        "sha256": "8761f069f0797dbfe399e686493d7ce9c95c0a9d3e08a6e836ea81338b2e17f7"
+      },
+      {
+        "name": "r5c-v1131-win/VSD18.FIR",
+        "bytes": 92723088,
+        "sha256": "fef13223f4eb993ad12eb8090f6485f05147fc7dfd4190ef4835238066cb3b60"
+      }
+    ],
+    "firmware": [
+      {
+        "file": "VSD18.FIR",
+        "bytes": 92723088,
+        "sha256": "fef13223f4eb993ad12eb8090f6485f05147fc7dfd4190ef4835238066cb3b60",
+        "candidates": [
+          {
+            "offset": 28329562,
+            "size": [
+              8192,
+              4320
+            ],
+            "layout": ">HH",
+            "field_sha256": "7084afe0a47339a117828b3c5d8f3d772fa2baa6fc6f2c9f9bea5feef0d5bb66",
+            "status": "literal only"
+          }
+        ],
+        "middle_64KiB_entropy_bits": 7.996874527310063,
+        "prefix_hex": "18020040000000000000000000000000312e312e332e372e392e3100000000009d1f533f0001000020010000ffffffff"
+      }
+    ]
+  },
+  {
+    "archive": "r6iii.zip",
+    "sha256": "cc8909348e4134768fe5973576a650d9823af68c4ded939b33d85097c03c127d",
+    "members": [
+      {
+        "name": "update-procedure-pdf/camera-firmwareupdate-en.pdf",
+        "bytes": 361900,
+        "sha256": "e88378c6f5001c80ecaf1d9416b04a34413bf9a4ad5b9bf00b7e7c51fbb9cdda"
+      },
+      {
+        "name": "update-procedure-pdf/camera-firmwareupdate-fr.pdf",
+        "bytes": 453058,
+        "sha256": "531a3e85a662492e3568d122fed5fc062c13f9ce2fa45e8febfe5b0e3932f04a"
+      },
+      {
+        "name": "update-procedure-pdf/camera-firmwareupdate-jp.pdf",
+        "bytes": 877538,
+        "sha256": "d59c2a2fb5fcb36a4c01b8fcaa5268a39ce6f076c85233345f01855296d29126"
+      },
+      {
+        "name": "update-procedure-pdf/camera-firmwareupdate-sp.pdf",
+        "bytes": 411962,
+        "sha256": "1c3294db34532e01a54ec42b9461eb3fa8e331794b6593b85b122858f2e0c77e"
+      },
+      {
+        "name": "update-procedure-pdf/camera-firmwareupdate-zh.pdf",
+        "bytes": 481004,
+        "sha256": "cabc3e788d124d627128ae913abf8fb7a5a25c5e052efc040937641f614b4993"
+      },
+      {
+        "name": "R6311200.FIR",
+        "bytes": 66334448,
+        "sha256": "5b9dc299cdef468e9a5c432d00fa977216b08647af1e0ad9144fbdd1a53668cd"
+      }
+    ],
+    "firmware": [
+      {
+        "file": "R6311200.FIR",
+        "bytes": 66334448,
+        "sha256": "5b9dc299cdef468e9a5c432d00fa977216b08647af1e0ad9144fbdd1a53668cd",
+        "candidates": [],
+        "middle_64KiB_entropy_bits": 7.997117965277938,
+        "prefix_hex": "18050080000000000000000000000000312e312e322e362e342e300000000000693fec070001000020010000ffffffff"
+      }
+    ]
+  }
+]

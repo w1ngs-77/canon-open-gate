@@ -1,0 +1,221 @@
+{
+  "clip": "1Ky9ikUQOfsB2B1EWXAIdSLJhwMQfRCTb",
+  "prefix_sha256": "6ac7b78f4b9f72533eb4d443dec128badeaf2c6c517887ebba989a8ce89c54c6",
+  "samples": {
+    "0": {
+      "offset": 130781996,
+      "size": 17050,
+      "sha256": "0593e8af783f3fc6b25ebe488787be6a6287e375f2a8ad46d1faa815e26be033",
+      "records": {
+        "1": {
+          "size": 24,
+          "sha256": "3ec47bdcb79802fdeb3727b48e146f0cf0d1cc727361e9a599989ed2f7c280b7"
+        },
+        "2": {
+          "size": 16,
+          "sha256": "e8480719d697475ba6f02a620c6eb7fe642be05a3ffa0bc0a2fb34d8ab84460e"
+        },
+        "3": {
+          "size": 16,
+          "sha256": "b3c37a42762d7d0331e4d5dc036081930a3ba4db691cdb74d475e2e129cfa224"
+        },
+        "4": {
+          "size": 24,
+          "sha256": "fc27ecec77bff3f90be5c937c562582da86601e7d80dc984e1367645db80837f"
+        },
+        "5": {
+          "size": 40,
+          "sha256": "426261af5d48a538b37bed39ad3aee53420386bca025663fc529777aafc665eb"
+        },
+        "6": {
+          "size": 20,
+          "sha256": "d2b4d7400e703fa457680f4633a2b16914cbc03d51ac812ba843109ad6837c28"
+        },
+        "7": {
+          "size": 108,
+          "sha256": "97fb62c50d8e79c581e57b4403b75ed9c35a69ef0b1655cbe152e2cf7c60dc78"
+        },
+        "8": {
+          "size": 228,
+          "sha256": "1c06b0b90e9a2211e2a6ae2d18ad1124564cafec42a2dab1eea15732fdfaa910"
+        },
+        "9": {
+          "size": 3578,
+          "sha256": "609a714dd4bc6a25277e9e4703c09b90c842c52f357bc85ae2b632c9462fde23",
+          "maker_tags": [
+            "0x4015",
+            "0x4033",
+            "0x402e",
+            "0x4045"
+          ]
+        },
+        "10": {
+          "size": 72,
+          "sha256": "72d7fcc109dce04102f000ecc3af9a6553ff072972234585b0fbf0a425c0dd00"
+        },
+        "11": {
+          "size": 624,
+          "sha256": "c9e26ab05c5918cc468e42c654f80dbffb1bb6686b47eeae794cdeaebee73a14"
+        },
+        "12": {
+          "size": 12300,
+          "sha256": "f4a20db9cd5b5a9f7f383b0cdba69c3d5fbcf216eda2b8bca27aa8d61734074f"
+        }
+      }
+    },
+    "612": {
+      "offset": 3358235048,
+      "size": 17050,
+      "sha256": "67fe3faedb6f1fb2f39bf7f74c157423770d4f4eab0d5030fa43c5a60ff6de1a",
+      "records": {
+        "1": {
+          "size": 24,
+          "sha256": "30ef486c366b8752a15726fe09c2a1e98f814fd946bc55586368cd8f1e4c7cce"
+        },
+        "2": {
+          "size": 16,
+          "sha256": "e8480719d697475ba6f02a620c6eb7fe642be05a3ffa0bc0a2fb34d8ab84460e"
+        },
+        "3": {
+          "size": 16,
+          "sha256": "b3c37a42762d7d0331e4d5dc036081930a3ba4db691cdb74d475e2e129cfa224"
+        },
+        "4": {
+          "size": 24,
+          "sha256": "fc27ecec77bff3f90be5c937c562582da86601e7d80dc984e1367645db80837f"
+        },
+        "5": {
+          "size": 40,
+          "sha256": "426261af5d48a538b37bed39ad3aee53420386bca025663fc529777aafc665eb"
+        },
+        "6": {
+          "size": 20,
+          "sha256": "d2b4d7400e703fa457680f4633a2b16914cbc03d51ac812ba843109ad6837c28"
+        },
+        "7": {
+          "size": 108,
+          "sha256": "97fb62c50d8e79c581e57b4403b75ed9c35a69ef0b1655cbe152e2cf7c60dc78"
+        },
+        "8": {
+          "size": 228,
+          "sha256": "1c06b0b90e9a2211e2a6ae2d18ad1124564cafec42a2dab1eea15732fdfaa910"
+        },
+        "9": {
+          "size": 3578,
+          "sha256": "609a714dd4bc6a25277e9e4703c09b90c842c52f357bc85ae2b632c9462fde23",
+          "maker_tags": [
+            "0x4015",
+            "0x4033",
+            "0x402e",
+            "0x4045"
+          ]
+        },
+        "10": {
+          "size": 72,
+          "sha256": "72d7fcc109dce04102f000ecc3af9a6553ff072972234585b0fbf0a425c0dd00"
+        },
+        "11": {
+          "size": 624,
+          "sha256": "c9e26ab05c5918cc468e42c654f80dbffb1bb6686b47eeae794cdeaebee73a14"
+        },
+        "12": {
+          "size": 12300,
+          "sha256": "07ea0f4899d3509e2746a98c4ccfcfb9876369264f9cef53ba703b6e5c0a4482"
+        }
+      }
+    },
+    "1223": {
+      "offset": 6585187602,
+      "size": 17050,
+      "sha256": "cd60963ce3c100a483c26d36ad2346510c2c68544a60fa5994312f956144ac9a",
+      "records": {
+        "1": {
+          "size": 24,
+          "sha256": "b44055c682171675ef3ff502a81fd0a7d85fd77531f7d8c0bf4d11873d504065"
+        },
+        "2": {
+          "size": 16,
+          "sha256": "e8480719d697475ba6f02a620c6eb7fe642be05a3ffa0bc0a2fb34d8ab84460e"
+        },
+        "3": {
+          "size": 16,
+          "sha256": "b3c37a42762d7d0331e4d5dc036081930a3ba4db691cdb74d475e2e129cfa224"
+        },
+        "4": {
+          "size": 24,
+          "sha256": "fc27ecec77bff3f90be5c937c562582da86601e7d80dc984e1367645db80837f"
+        },
+        "5": {
+          "size": 40,
+          "sha256": "426261af5d48a538b37bed39ad3aee53420386bca025663fc529777aafc665eb"
+        },
+        "6": {
+          "size": 20,
+          "sha256": "d2b4d7400e703fa457680f4633a2b16914cbc03d51ac812ba843109ad6837c28"
+        },
+        "7": {
+          "size": 108,
+          "sha256": "97fb62c50d8e79c581e57b4403b75ed9c35a69ef0b1655cbe152e2cf7c60dc78"
+        },
+        "8": {
+          "size": 228,
+          "sha256": "1c06b0b90e9a2211e2a6ae2d18ad1124564cafec42a2dab1eea15732fdfaa910"
+        },
+        "9": {
+          "size": 3578,
+          "sha256": "609a714dd4bc6a25277e9e4703c09b90c842c52f357bc85ae2b632c9462fde23",
+          "maker_tags": [
+            "0x4015",
+            "0x4033",
+            "0x402e",
+            "0x4045"
+          ]
+        },
+        "10": {
+          "size": 72,
+          "sha256": "72d7fcc109dce04102f000ecc3af9a6553ff072972234585b0fbf0a425c0dd00"
+        },
+        "11": {
+          "size": 624,
+          "sha256": "c9e26ab05c5918cc468e42c654f80dbffb1bb6686b47eeae794cdeaebee73a14"
+        },
+        "12": {
+          "size": 12300,
+          "sha256": "3d7de4d4396cc93e3a680ff14aa8476d9309295bde7587343a20a4361a1c7cb4"
+        }
+      }
+    }
+  },
+  "cmt3_sensorinfo_words": [
+    34,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "iad1_offset": 19251,
+  "iad1_crop_inclusive": [
+    16,
+    8,
+    8207,
+    4327
+  ],
+  "iad1_second_rect_inclusive": [
+    0,
+    0,
+    8223,
+    4335
+  ]
+}

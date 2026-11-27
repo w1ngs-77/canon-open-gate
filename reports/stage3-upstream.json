@@ -1,0 +1,20 @@
+{
+  "c400-1031.zip": "model not supported : 0x40000224",
+  "c400-1051.zip": "model not supported : 0x40000224",
+  "c400-later.zip": "model not supported : 0x40000224",
+  "r5.zip": {
+    "model_id": 2147484705,
+    "h1": "810f7bbb9aa584ac136cd6775ecddd18872e0d9b26a35a9fdbe89ed2b4561e42",
+    "h2": "4a2b50d83ff7536b7c350fde6147d13f2b67336ff0d19b5ab252c0f8070e50bd",
+    "v1": true,
+    "v2": true
+  },
+  "r5c.zip": {
+    "model_id": 1073742360,
+    "h1": "e6aa3619260c5c99ada442ae53c39d0ef4b32b3bf2579fcf139271ab3efa9a5c",
+    "h2": "bc1b931b329a0608deefa8b52eee06714a48f871ad3ac3ab5521b30414897904",
+    "v1": true,
+    "v2": true
+  },
+  "r6iii.zip": "model not supported : 0x80000518"
+}

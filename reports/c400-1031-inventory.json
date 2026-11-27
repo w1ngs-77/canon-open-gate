@@ -1,0 +1,53 @@
+[
+  {
+    "archive": "c400-1031.zip",
+    "sha256": "aa79cafadad594cc5a8b047176aef0aa6e68af47bc16d42aaea78b9816dea8c2",
+    "members": [
+      {
+        "name": "c400-v1031-win/EOS C400_Firmware Update Procedure_EN.pdf",
+        "bytes": 178069,
+        "sha256": "d335b61a748fd16505c6ca8f72f43bcd3b984ed8256cd733321652059fa4c1ae"
+      },
+      {
+        "name": "c400-v1031-win/EOS C400_Firmware Update Procedure_ES.pdf",
+        "bytes": 244403,
+        "sha256": "1c5aa4f9cdce1b562eb201b0569989d2783e18a7d28a25ddaea046a63b714cec"
+      },
+      {
+        "name": "c400-v1031-win/EOS C400_Firmware Update Procedure_FR.pdf",
+        "bytes": 179587,
+        "sha256": "69bfe17bd7a0d9f580309933f58abe403d2ca825066ee827646fa74b5c8d84c1"
+      },
+      {
+        "name": "c400-v1031-win/EOS C400_Firmware Update Procedure_JP.pdf",
+        "bytes": 369184,
+        "sha256": "f5d7a37121d96eaf903b016b5b4b60ed6bff9cf49b940074300e053a895f9ed6"
+      },
+      {
+        "name": "c400-v1031-win/EOS C400_Firmware Update Procedure_ZH.pdf",
+        "bytes": 317127,
+        "sha256": "f9f0b9624b0d82f92c0511b4eac5e56119ac4fedceb1cfb86fc1a5def47f87da"
+      },
+      {
+        "name": "c400-v1031-win/eosc400-ossinfo.pdf",
+        "bytes": 519680,
+        "sha256": "8e739bc77b222fc936897494393eb8d666feed4d311083f162004dc55add58ff"
+      },
+      {
+        "name": "c400-v1031-win/VUA3.FIR",
+        "bytes": 98920160,
+        "sha256": "bee6fe3c7a7f2dd8bc37fb4aef71417fe617bd8244a20962323e0206b3703eeb"
+      }
+    ],
+    "firmware": [
+      {
+        "file": "VUA3.FIR",
+        "bytes": 98920160,
+        "sha256": "bee6fe3c7a7f2dd8bc37fb4aef71417fe617bd8244a20962323e0206b3703eeb",
+        "candidates": [],
+        "middle_64KiB_entropy_bits": 7.997612880626134,
+        "prefix_hex": "24020040000000000000000000000000312e302e332e322e342e300000000000488a18100001000020010000ffffffff"
+      }
+    ]
+  }
+]

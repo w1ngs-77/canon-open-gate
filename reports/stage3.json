@@ -1,0 +1,290 @@
+{
+  "c400-1031.zip": {
+    "sha256": "bee6fe3c7a7f2dd8bc37fb4aef71417fe617bd8244a20962323e0206b3703eeb",
+    "model": "0x40000224",
+    "signatures": [
+      {
+        "regions": [
+          [
+            0,
+            32
+          ],
+          [
+            36,
+            68
+          ],
+          [
+            256,
+            2479552
+          ]
+        ],
+        "sha256": "ec5702556eeeca532fa4b81f109c9070f05ab68d299105a926bae1aa9ba46b5f",
+        "valid_under_test_key": true
+      },
+      {
+        "regions": [
+          [
+            2479808,
+            96440352
+          ]
+        ],
+        "sha256": "518cfc4492cbcbf32eb278148b57fbe8c0f0424122d27663eaa0723d7d0a6c20",
+        "valid_under_test_key": true
+      }
+    ],
+    "body_prefixes": {
+      "body_A": {
+        "zlib": "decoder rejected prefix",
+        "gzip": "decoder rejected prefix",
+        "bzip2": "decoder rejected prefix",
+        "xz": "decoder rejected prefix"
+      },
+      "body_B": {
+        "zlib": "decoder rejected prefix",
+        "gzip": "decoder rejected prefix",
+        "bzip2": "decoder rejected prefix",
+        "xz": "decoder rejected prefix"
+      }
+    }
+  },
+  "c400-1051.zip": {
+    "sha256": "077de1572e27942ff956d8a55ea89936a4d5811b14d5e7584b1b3d8d5eef9b4d",
+    "model": "0x40000224",
+    "signatures": [
+      {
+        "regions": [
+          [
+            0,
+            32
+          ],
+          [
+            36,
+            68
+          ],
+          [
+            256,
+            2481088
+          ]
+        ],
+        "sha256": "6a89eeac497d3f0f3ef42375a3de17543483511973039c2ea672634b28a36772",
+        "valid_under_test_key": true
+      },
+      {
+        "regions": [
+          [
+            2481344,
+            96635008
+          ]
+        ],
+        "sha256": "4f2c3098b77ba49df1b719599a3e4d176aca5224496a7686627f45025253bc67",
+        "valid_under_test_key": true
+      }
+    ],
+    "body_prefixes": {
+      "body_A": {
+        "zlib": "decoder rejected prefix",
+        "gzip": "decoder rejected prefix",
+        "bzip2": "decoder rejected prefix",
+        "xz": "decoder rejected prefix"
+      },
+      "body_B": {
+        "zlib": "decoder rejected prefix",
+        "gzip": "decoder rejected prefix",
+        "bzip2": "decoder rejected prefix",
+        "xz": "decoder rejected prefix"
+      }
+    }
+  },
+  "c400-later.zip": {
+    "sha256": "19d0e595d8ecf66e696801e8ba9ed8f6175eae446f3e8859e452fa6c7ace1acb",
+    "model": "0x40000224",
+    "signatures": [
+      {
+        "regions": [
+          [
+            0,
+            32
+          ],
+          [
+            36,
+            68
+          ],
+          [
+            256,
+            2490752
+          ]
+        ],
+        "sha256": "817a9d5e38ca467883e1acf8ca8e43c01172eb09aff0c0c8f65986fa75a40037",
+        "valid_under_test_key": true
+      },
+      {
+        "regions": [
+          [
+            2491008,
+            98307264
+          ]
+        ],
+        "sha256": "0ac80ae48e3042b322bfed759f706219e9822e29c969fce7b83e942f9ccb6606",
+        "valid_under_test_key": true
+      }
+    ],
+    "body_prefixes": {
+      "body_A": {
+        "zlib": "decoder rejected prefix",
+        "gzip": "decoder rejected prefix",
+        "bzip2": "decoder rejected prefix",
+        "xz": "decoder rejected prefix"
+      },
+      "body_B": {
+        "zlib": "decoder rejected prefix",
+        "gzip": "decoder rejected prefix",
+        "bzip2": "decoder rejected prefix",
+        "xz": "decoder rejected prefix"
+      }
+    }
+  },
+  "r5.zip": {
+    "sha256": "7f5efb0dd15c4d36d4c5dbd1b89b474c2fad3e974283bac6396e7a274735891a",
+    "model": "0x80000421",
+    "signatures": [
+      {
+        "regions": [
+          [
+            0,
+            32
+          ],
+          [
+            36,
+            68
+          ],
+          [
+            256,
+            3572752
+          ]
+        ],
+        "sha256": "810f7bbb9aa584ac136cd6775ecddd18872e0d9b26a35a9fdbe89ed2b4561e42",
+        "valid_under_test_key": true
+      },
+      {
+        "regions": [
+          [
+            3573008,
+            51036400
+          ]
+        ],
+        "sha256": "4a2b50d83ff7536b7c350fde6147d13f2b67336ff0d19b5ab252c0f8070e50bd",
+        "valid_under_test_key": true
+      }
+    ],
+    "body_prefixes": {
+      "body_A": {
+        "zlib": "decoder rejected prefix",
+        "gzip": "decoder rejected prefix",
+        "bzip2": "decoder rejected prefix",
+        "xz": "decoder rejected prefix"
+      },
+      "body_B": {
+        "zlib": "decoder rejected prefix",
+        "gzip": "decoder rejected prefix",
+        "bzip2": "decoder rejected prefix",
+        "xz": "decoder rejected prefix"
+      }
+    }
+  },
+  "r5c.zip": {
+    "sha256": "fef13223f4eb993ad12eb8090f6485f05147fc7dfd4190ef4835238066cb3b60",
+    "model": "0x40000218",
+    "signatures": [
+      {
+        "regions": [
+          [
+            0,
+            32
+          ],
+          [
+            36,
+            68
+          ],
+          [
+            256,
+            2242848
+          ]
+        ],
+        "sha256": "e6aa3619260c5c99ada442ae53c39d0ef4b32b3bf2579fcf139271ab3efa9a5c",
+        "valid_under_test_key": true
+      },
+      {
+        "regions": [
+          [
+            2243104,
+            90479984
+          ]
+        ],
+        "sha256": "bc1b931b329a0608deefa8b52eee06714a48f871ad3ac3ab5521b30414897904",
+        "valid_under_test_key": true
+      }
+    ],
+    "body_prefixes": {
+      "body_A": {
+        "zlib": "decoder rejected prefix",
+        "gzip": "decoder rejected prefix",
+        "bzip2": "decoder rejected prefix",
+        "xz": "decoder rejected prefix"
+      },
+      "body_B": {
+        "zlib": "decoder rejected prefix",
+        "gzip": "decoder rejected prefix",
+        "bzip2": "decoder rejected prefix",
+        "xz": "decoder rejected prefix"
+      }
+    }
+  },
+  "r6iii.zip": {
+    "sha256": "5b9dc299cdef468e9a5c432d00fa977216b08647af1e0ad9144fbdd1a53668cd",
+    "model": "0x80000518",
+    "signatures": [
+      {
+        "regions": [
+          [
+            0,
+            32
+          ],
+          [
+            36,
+            68
+          ],
+          [
+            256,
+            5731568
+          ]
+        ],
+        "sha256": "e4fca0e05e7573cbb6693a21989d4fbb564ca60fa0a205064152ebe1637993ed",
+        "valid_under_test_key": true
+      },
+      {
+        "regions": [
+          [
+            5731824,
+            60602624
+          ]
+        ],
+        "sha256": "a4aabf95c242907d6d0bd2b0991df004cef6de3474fe495d1e9ac1066401700b",
+        "valid_under_test_key": true
+      }
+    ],
+    "body_prefixes": {
+      "body_A": {
+        "zlib": "decoder rejected prefix",
+        "gzip": "decoder rejected prefix",
+        "bzip2": "decoder rejected prefix",
+        "xz": "decoder rejected prefix"
+      },
+      "body_B": {
+        "zlib": "decoder rejected prefix",
+        "gzip": "decoder rejected prefix",
+        "bzip2": "decoder rejected prefix",
+        "xz": "decoder rejected prefix"
+      }
+    }
+  }
+}

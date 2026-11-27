@@ -1,0 +1,17 @@
+{
+  "size": 394464,
+  "sha256": "753d68b878e7c25204cbd3aa323ed588c466d40c8d8e26d86b960682106513f9",
+  "checks": {
+    "calendar_valid": true,
+    "zero_padding": true,
+    "separator_all_ones": true,
+    "whole_records": true,
+    "all_tag_prefixes": true,
+    "payload_size_equals_16_per_slot": true
+  },
+  "slots": 19721,
+  "null_slots": 16978,
+  "tags_with_prefix": 19721,
+  "trailing_remainder": 0,
+  "compatible_layout": true
+}
