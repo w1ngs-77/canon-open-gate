@@ -1,19 +1,19 @@
-# Этап 9. Как проверить экспорт Sensor Mode
+# Stage 9. Testing Sensor Mode exports
 
-**Статус — ожидаются реальные образцы.** База 3cf7dbb. В рабочем каталоге и среди предоставленных файлов нет серии FF1, FF2, S35_1, S35_2, FF3 или привязанной к ней пары исходных MP4. В samples лежат прежние тестовые данные. Ни один диапазон экспорта R5 C пока не измерен. Исследование FIR на этом этапе не проводилось.
+**Status — awaiting real samples.** Starting commit 3cf7dbb. Neither the working directory nor the supplied files contained the FF1, FF2, S35_1, S35_2, FF3 series or a corresponding pair of original MP4s. The samples directory contains earlier test data. No R5 C export byte range has yet been measured. This stage included no further FIR investigation.
 
-## Одна серия с одной камеры
+## One series from one camera
 
-Использовать VIDEO, записать установленную версию. Выбрать штатное сочетание, доступное в обоих режимах: DCI 4096×2160, MP4 HEVC 422 10 bit, одна частота 23.98P или 24.00P, один Custom Picture Canon Log 3. Перед каждым экспортом сверять фактически выбранные параметры на экране, включая разрешение, частоту, IS и Gamma/Color Space. Если камера автоматически меняет другие пункты и равенство настроек восстановить невозможно, записать различия как сопутствующие факторы. [Источник и основания](stage8.md)
+Use VIDEO and record the installed version. Choose a stock combination available in both modes: DCI 4096×2160, MP4 HEVC 4:2:2 10-bit, one frame rate (23.98P or 24.00P), and one Canon Log 3 Custom Picture. Before each export, check the actual selections on screen, including resolution, frame rate, IS and Gamma/Color Space. If the camera automatically changes other items and the settings cannot be matched, record those differences as confounding factors. [Source and rationale](stage8.md)
 
-1. С новой либо свободной от прежнего экспорта SD в слоте 2 сохранить FF1 через System Setup → Transfer Menu/CP → Save → To SD Card. Скопировать файл с карты в папку FF1 на компьютере, сохранить исходное имя и относительный путь. Если камера создала несколько файлов, сохранить дерево целиком.
-2. Без изменения режима **заново сохранить** FF2. Затем выбрать Super 35 и сделать два самостоятельных сохранения S35_1 и S35_2. Вернуть Full Frame и сделать FF3. После каждого сохранения сразу копировать в свою папку: следующее сохранение перезаписывает файл на SD. Для контроля времени записать фактический момент каждого сохранения, предпочтительно с неодинаковыми интервалами. Экспорты не загружать обратно.
-3. С каждой меткой сохранить фото экрана или запись показаний. Использовать приватный каталог вне Git. Перед любой публикацией проверить наличие сетевых и персональных данных. Анализ возможен целиком у владельца. Если есть клипы, сохранить имена, хеши и соответствие меткам отдельно. Для основной серии избегать записи клипов между повторами одного режима, чтобы не изменять счётчики.
-4. При нескольких экспортированных компонентах сопоставить их по исходному относительному пути и запускать анализ для каждой полной пятёрки отдельно. Появление/исчезновение компонента зафиксировать как отдельное структурное наблюдение.
+1. Using a new SD card or one without an earlier export in slot 2, save FF1 through System Setup → Transfer Menu/CP → Save → To SD Card. Copy the file to the FF1 folder on the computer, retaining its original name and relative path. Preserve the entire tree if the camera creates several files.
+2. Without changing mode, **save FF2 again from the camera**. Select Super 35 and make independent saves S35_1 and S35_2. Return to Full Frame and save FF3. Immediately copy each save to its own folder, since the next save overwrites the file on the card. Record actual save times, preferably at unequal intervals, to help identify time-dependent changes. Do not load the exports back onto the camera.
+3. Include a screen photo or a written record of the display readings for each label. Use a private directory outside Git. Check for network and personal information before any publication. The owner can perform the entire analysis locally. If clips exist, record their names, hashes and matching labels separately. Avoid recording clips between repetitions of a mode in the main series, to keep counters stable.
+4. Match exported components by their original relative paths and analyze each complete set of five separately. Record any component appearing or disappearing as a separate structural observation.
 
-## Запуск на компьютере
+## Running the comparison on a computer
 
-В примере `export` означает имя одного и того же компонента на карте. Python 3.10+, без сторонних зависимостей. Из корня репозитория:
+In this example, `export` denotes the same on-card component in each save. Python 3.10+ is required, with no third-party dependencies. Run from the repository root:
 
 ```sh
 python tools/sensor_mode.py --ff1 ../private/FF1/export --ff2 ../private/FF2/export \
@@ -22,26 +22,26 @@ python tools/sensor_mode.py --ff1 ../private/FF1/export --ff2 ../private/FF2/exp
 python -m unittest discover -s tests -v
 ```
 
-Для вывода выбрать отдельный новый путь: перенаправление оболочки открывает его до запуска Python. Сам анализатор открывает входы только для чтения. JSON содержит длины, SHA-256, признаки формата, смещения и счётчики. В отчёт не выводятся строки или значения из сохранений.
+Choose a separate, new output path. Shell redirection opens the output before Python starts. The analyzer opens inputs read-only. Its JSON includes lengths, SHA-256 hashes, format hints, offsets and counts. It omits strings and values taken from the saves.
 
-## Как читать результат
+## Interpreting the results
 
-* Распознаются префиксы ZIP, gzip, xz, SQLite, binary plist и XML с декларацией. Совпадение — подсказка для выбора парсера. Для таких данных и разных длин сравнение смещений остановлено. Неизвестный формат допускает только предварительный анализ фиксированных позиций. Даже при одинаковой длине внутренняя перестановка записей может сделать его ненадёжным.
-* Смещения десятичные с нуля, конец диапазона исключён. FF1 и S35_1 задают первичное различие. Класс mode_correlated требует совпадения FF2 и FF3 с FF1, а S35_2 с S35_1. failed_holdout означает, что разница первой пары не выдержала повторов. repeat_noise фиксирует изменчивость при совпадении первой пары. constant совпадает во всех пяти. Отдельные счётчики показывают различия всех пар внутри каждого режима, до фильтрации.
-* Суммы CRC32 и Adler32 проверяются для 4-байтового начала/конца в обоих порядках байтов по всему оставшемуся содержимому. Полное совпадение на пяти входах выделяется отдельно. Другие суммы, временные метки грубой точности, дубли enum и зависимые параметры могут остаться среди кандидатов. Нужны повтор в другое время, журнал настроек и независимый контроль. Семантика времени по одним байтам не определяется. Байтовая классификация также может пропустить устойчивый бит рядом с шумящим битом в одном байте.
-* Не более 16 МиБ на компонент. Диапазоны ограничены первыми 4096 сериями, общие счётчики полные. При ranges_truncated вывод непригоден для исчерпывающего списка смещений. Разные пути к одному inode отклоняются, одинаковое содержимое отдельных экспортов допустимо. Происхождение и независимость сохранений подтверждает владелец.
+* The analyzer recognizes prefixes for ZIP, gzip, xz, SQLite, binary plist and XML with a declaration. A match suggests a parser to try. For recognized formats or unequal lengths, offset comparison stops. Unknown formats allow only a preliminary fixed-position comparison. Reordered records can invalidate it even when lengths match.
+* Offsets are zero-based decimal with exclusive ends. FF1 and S35_1 define the initial difference. The mode_correlated class requires FF2 and FF3 to match FF1 and S35_2 to match S35_1. failed_holdout means an initial difference failed to repeat. repeat_noise means the first pair matched but repeats varied. constant means all five match. Separate counters show differences across all pairs within each mode before filtering.
+* The four-byte prefix and suffix are tested as CRC32 and Adler32 checksums of the remaining bytes in both byte orders. Matches across all five inputs are reported separately. Other checksums, coarse timestamps, duplicated enums and dependent parameters can remain candidates. Repeat at a different time, log settings and use an independent control. Bytes alone cannot establish time semantics. Byte-level classification can also miss a stable bit next to a noisy bit within one byte.
+* Components are limited to 16 MiB each. Output ranges are limited to the first 4096 runs, while total counts remain complete. When ranges_truncated is set, the report cannot supply an exhaustive offset list. Different paths to the same inode are rejected. Separate exports with identical content are allowed. The owner confirms provenance and independent saves.
 
-## Что проверит гипотезу
+## Evidence needed to test each hypothesis
 
-| Гипотеза | Какой результат изменит степень уверенности |
+| Hypothesis | Evidence that would change confidence |
 |---|---|
-| A. Идентификатор меню | Воспроизводимая смена значения в пяти сохранениях даст корреляцию с именованным режимом. Нужны обратный переход и исключение автоматически изменившихся свойств. |
-| B. Идентификатор профиля | Следующий эксперимент после пятёрки — перекрёстная серия из двух Sensor Mode и двух общих штатных разрешений, при остальных фиксированных параметрах и с повторами. Поле, следующее за разрешением при постоянном режиме, опровергает трактовку как простого enum Sensor Mode. Независимость от разрешения всё ещё допускает профиль семейства режимов. |
-| C. Ссылка на таблицу | Нужен декодер структуры или потребитель поля с подтверждённым отображением таблицы на данной сборке. Равенство числа правдоподобному адресу недостаточно. |
-| D. Геометрия считывания | Нужен атрибутированный этой версии VIDEO потребитель с применёнными координатами окна и таймингами либо независимая синхронная трасса границ сенсора и входного буфера минимум двух штатных режимов. Для Open Gate дополнительно нужны содержательные строки всей высоты в последовательных кадрах при целевой частоте. |
+| A. Menu identifier | A repeatable change across five saves would correlate the field with the named mode. Check the return transition and rule out settings that changed automatically. |
+| B. Profile identifier | After the five saves, cross two Sensor Modes with two stock resolutions supported by both, holding other parameters fixed and repeating each combination. A field that follows resolution within one mode would falsify the simple Sensor Mode enum interpretation. Independence from resolution still allows a profile identifying a family of modes. |
+| C. Table reference | Requires a structure decoder or a consumer of the field with a verified table mapping for this build. A number resembling an address is insufficient. |
+| D. Readout geometry | Requires a consumer identified in this VIDEO version showing applied window coordinates and timing, or an independent synchronized sensor-boundary and input-buffer trace in at least two stock modes. Open Gate additionally requires useful image content over the full height in successive frames at the target rate. |
 
-При наличии пары MP4 запустить `python tools/hevc_geometry.py FF.MP4 S35.MP4` на копиях. Сопоставить разрешение SPS и декодированного кадра, hvcC, профиль, уровень, окно, цвет, частоту и длительность. Для содержимого VPS/SPS/PPS использовать FFmpeg trace_headers, для тегов и временных выборок — ffprobe; неизвестные Canon-блоки оставить без атрибуции. При одинаковом растре проверить смещение периферийных меток на одной неподвижной сцене с фиксированными оптикой и фокусом, выключенным Digital IS. Это проверка поля зрения выбранного режима. Два MP4 сами по себе не локализуют источник кропа.
+If an MP4 pair is available, run `python tools/hevc_geometry.py FF.MP4 S35.MP4` on copies. Compare SPS and decoded dimensions, hvcC, profile, level, window, color, frame rate and duration. Use FFmpeg trace_headers for VPS/SPS/PPS contents and ffprobe for tags and timed samples. Leave unknown Canon blocks unattributed. For equal rasters, compare peripheral markers on one stationary scene with fixed optics and focus and Digital IS off. This tests the field of view of the selected mode. Two MP4s alone cannot locate the crop.
 
-## Проверки подготовки
+## Preparation checks
 
-Четыре новых теста на искусственных байтах проверяют отложенный возврат FF3, фильтрацию сумм и нестабильных полей, SHA-256, сохранность входов, границы, разные длины, распознавание обёртки, идентичные сохранения, повторную подстановку файла и ограничение объёма отчёта. Полный запуск — девять успешных тестов, один прежний тест подписи пропущен без переменной R5C_ARCHIVE. Тестовые наборы создаются во временном каталоге. Отчёт с кандидатами для камеры будет возможен после получения реальной серии.
+Four new synthetic-byte tests cover the held-out FF3 return, checksum and unstable-field filtering, SHA-256, input preservation, bounds, unequal lengths, wrapper recognition, identical saves, repeated use of the same file and the report size limit. The full run passed nine tests and skipped one earlier signature test because R5C_ARCHIVE was unset. Fixtures are created in a temporary directory. A report of camera-specific candidates requires a real series.

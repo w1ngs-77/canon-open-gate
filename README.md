@@ -1,12 +1,15 @@
-# Canon EOS R5 C · настоящее полноформатное видео 3:2
+# Canon EOS R5 C full-sensor 3:2 video research
 
-Исследовательский срез от 26.11.2026. Аппаратная осуществимость 8192×5464 при 24p остаётся открытой. Содержимое проекта — исходники анализа, хеши и проверенные наблюдения. Canon FIR и сторонние исполняемые файлы размещаются вне репозитория.
+Can the R5 C record the vertical field of view of an 8192 × 5464 still at 24 fps? The target is a 4096 × 2732 MP4 with Canon Log 3, 10-bit 4:2:2 HEVC. Full-height Cinema RAW Light is a secondary diagnostic target. This repository contains offline analysis tools, file hashes and research findings. There is no working camera patch.
 
-Начать с docs/research.md и docs/open-gate-feasibility.md. Источники — docs/firmware.md и docs/architecture.md. Критерии следующего этапа — docs/risks.md.
+The comparison of [original Full Frame and Super 35 recordings](docs/stage13.md) shows that the recorded RAW mosaics already have reduced height. The point at which the extra rows disappear remains unknown. See [sensor and ISP diagnostics](docs/stage14.md) for the evidence needed to distinguish sensor readout from downstream cropping.
 
-## Воспроизведение (Python 3, стандартная библиотека)
+## Reproduce the initial analysis
 
-Из корня проекта:
+The initial research snapshot is dated 26 November 2026. Start with the [findings](docs/research.md), [feasibility calculations](docs/open-gate-feasibility.md), [firmware inventory](docs/firmware.md), [camera comparison](docs/architecture.md) and [risks and prerequisites](docs/risks.md). Canon firmware and third-party executables are kept outside the repository.
+
+Run these commands from the repository root with Python 3 and the standard library:
+
 ```sh
 python3 tools/budget.py
 python3 tools/inspect_pair.py samples/before.bin samples/after.bin
@@ -15,23 +18,26 @@ python3 tools/inspect_pair.py ../originals/c400-1051.fir ../originals/c400-later
 python3 tools/projects.py
 ```
 
-Последняя команда обращается к GitHub и отражает текущее состояние веток. Остальные работают офлайн. Для повторения сравнения извлечь VUA6.FIR и VUA9.FIR из соответствующих ZIP в отдельный каталог под именами из команды. В samples лежат два созданных для этого проекта 13-байтовых тестовых файла. Первый содержит 8192×4320, второй 8192×5464, оба с известным смещением 9. Отчёт по ним служит контролем корректности поиска. Объём оперативной памяти для исследования пары — порядка суммы размеров файлов и накладных расходов Python.
+Only the last command contacts GitHub to check current branches. For the C400 comparison, extract VUA6.FIR and VUA9.FIR from their respective ZIP archives into a separate directory using the filenames shown above. The two 13-byte binary fixtures in `samples/` contain 8192 × 4320 and 8192 × 5464 at offset 9. They check the search procedure. Comparing real files requires roughly their combined size in memory plus Python overhead.
 
-## Этап 2
-
-[Новые результаты, происхождение архивов и интерпретация](docs/stage2.md). Воспроизведение на локальных копиях:
 ```sh
 python3 -m unittest discover -s tests -v
 python3 tools/fir_layout.py ../originals/r5c.zip
 python3 tools/fir_layout.py --compare ../originals/c400-1031.zip ../originals/c400-1051.zip
 ```
 
-[Этап 3: проверка подписей и границы извлечения кода](docs/stage3.md).
+## Research stages
 
-[Этап 4: порты DIGIC X, состав ПО R5 C и время развёртки](docs/stage4.md).
-
-[Этап 5: геометрия оригинальных CRM и контроль сенсора](docs/stage5.md).
-
-[Этап 6: приоритет 4K Canon Log 3 и ограничения кодеков](docs/stage6.md).
-
-[Этап 7: проверка HEVC на реальных потоках и план испытаний](docs/stage7.md).
+- [2. Firmware archive provenance and binary layouts](docs/stage2.md)
+- [3. Signature verification and limits of executable extraction](docs/stage3.md)
+- [4. DIGIC X ports, R5 C software components and scan time](docs/stage4.md)
+- [5. Geometry in original CRM files](docs/stage5.md)
+- [6. 4K Canon Log 3 and codec limits](docs/stage6.md)
+- [7. HEVC stream controls and test plan](docs/stage7.md)
+- [8. Sensor mode interfaces and capture protocol](docs/stage8.md)
+- [9. Comparing VIDEO settings exports](docs/stage9.md)
+- [10. Public settings files and owner controls](docs/stage10.md)
+- [11. Remote interfaces and software encoding](docs/stage11.md)
+- [12. Reference firmware and video-path evidence](docs/stage12.md)
+- [13. Full Frame and Super 35 RAW comparison](docs/stage13.md)
+- [14. Observing sensor output and ISP input](docs/stage14.md)

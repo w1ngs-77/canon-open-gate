@@ -6,9 +6,9 @@ Could someone already running 1.1.3.1 help us identify how the R5 C saves its Se
 
 Use a spare SD card with no previous backup. Copy the newly saved files to separate folders (FF1, FF2, S35_1, S35_2, FF3) after each save, preserving relative paths under PRIVATE. A photo of the settings screen for each mode would help. Only ordinary menu saves are involved. Please keep the exports private: you can run the comparison locally and share just the offset report. If interested, please reply with your firmware version first.
 
-### Где разместить вручную
+### Where to post manually
 
-- [Canon Community, Professional Video](https://community.usa.canon.com/t5/Professional-Video/bd-p/professionalvideo) — [тема о сохранении VIDEO именно на R5 C](https://community.usa.canon.com/t5/Professional-Video/Save-restore-VIDEO-settings-on-R5-C-to-SD-card/td-p/564247).
-- [r/canon](https://www.reddit.com/r/canon/) — [обсуждение резервных копий видеорежима R5 C](https://www.reddit.com/r/canon/comments/1i0dv3w).
+- [Canon Community, Professional Video](https://community.usa.canon.com/t5/Professional-Video/bd-p/professionalvideo) — [R5 C VIDEO settings backup thread](https://community.usa.canon.com/t5/Professional-Video/Save-restore-VIDEO-settings-on-R5-C-to-SD-card/td-p/564247).
+- [r/canon](https://www.reddit.com/r/canon/) — [discussion of R5 C video-mode backups](https://www.reddit.com/r/canon/comments/1i0dv3w).
 
-Наличие владельцев в обсуждении подтверждает возможность адресного запроса. Версия прошивки и готовность предоставить материал неизвестны.
+Owners have taken part in these discussions. Their firmware versions and willingness to share samples are unknown.

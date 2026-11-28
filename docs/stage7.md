@@ -1,50 +1,50 @@
-# Этап 7 · геометрия HEVC · 26 ноября 2026
+# Stage 7 · HEVC geometry · 26 November 2026
 
-Продолжение 5d5fe77. Результат D: проверен способ описания некратной CTU высоты и независимого контроля первого декодированного кадра. Камерных оригиналов трёх запрошенных режимов в проверяемом виде получить не удалось. Работы на устройстве не проводились.
+Continuing from 5d5fe77, result D verifies how a stream describes a height that is not a multiple of the CTU size and how to check the first decoded frame independently. We could not obtain verifiable camera originals of the three requested modes. We performed no work on a device.
 
-## Новые входные данные
+## New inputs
 
-Проверена [официальная страница Canon EOS VR Utility](https://app.ssw.imaging-saas.canon/app/en/vru.html). Original Clip RF5.2mm — CRM. Две другие ссылки Original Clip действительно ведут на камерные MP4. В обоих файлах содержится идентификатор Canon EOS R50 V. Это независимый контроль работы анализатора, не характеристика R5 C. Загружены диапазоны bytes=0-8388607 каждого файла (206, полные размеры 525980520 и 517537462 байта для C043 и C039 соответственно). Результаты и SHA-256 именно префиксов — reports/stage7-canon-controls.json.
+We checked the [official Canon EOS VR Utility page](https://app.ssw.imaging-saas.canon/app/en/vru.html). The RF5.2mm Original Clip is CRM. The two other Original Clip links lead to camera-original MP4 files, both identifying the Canon EOS R50 V. These clips independently test the analyzer. We downloaded bytes=0-8388607 of each file (HTTP 206, full sizes of 525980520 and 517537462 bytes for C043 and C039 respectively). reports/stage7-canon-controls.json contains the results and SHA-256 hashes of those prefixes.
 
-| Поле | Оба оригинала R50 V |
+| Field | Both R50 V originals |
 |---|---|
-| hvcC | 201 байт; по одному NAL типов 32/33/34 (VPS/SPS/PPS), префикс длины 4 байта |
-| Профиль/уровень | profile_idc 4, Range Extensions; High tier, Level 5.0 |
-| Геометрия | 3840×2160 в SPS и первом декодированном кадре; MinCb 8, CTU 32 |
-| Данные | 4:2:2, 10 бит; hvc1; номинально 30000/1001, timescale 30000, первый пакет длится 1001 тик |
-| Цвет | ffprobe: полный диапазон, матрица bt709, значения primaries/transfer не определены. MediaInfo также сообщает BT.709 для matrix. Без дополнительной атрибуции гамма неизвестна. |
+| hvcC | 201 bytes, one NAL unit each of types 32/33/34 (VPS/SPS/PPS), four-byte length prefix |
+| Profile/level | profile_idc 4, Range Extensions, High tier, Level 5.0 |
+| Geometry | 3840×2160 in the SPS and first decoded frame, MinCb 8, CTU 32 |
+| Stream | 4:2:2, 10-bit, hvc1, nominally 30000/1001, timescale 30000, first packet duration 1001 ticks |
+| Color | ffprobe reports full range, bt709 matrix and unspecified primaries/transfer. MediaInfo also reports a BT.709 matrix. Gamma requires additional evidence. |
 
-Сигнатура модели считана через strings, кодек и структура проверены ffprobe, FFmpeg trace_headers, собственным чтением массивов hvcC и фактическим декодированием кадра. Пакеты всего клипа и стабильность PTS на всём интервале не проверялись. Контрольные файлы содержат дополнительные дорожки данных; их назначение как носителя Canon Log 3 не установлено.
+We read the model identifier with strings and checked codec and structure using ffprobe, FFmpeg trace_headers, direct parsing of hvcC arrays and an actual frame decode. We did not inspect packets and PTS stability across the entire clip. Both files contain additional data tracks. Their role in carrying Canon Log 3 information is unverified.
 
-Контрольные потоки FFmpeg FATE Main_422_10_A_RExt_Sony_1.bin и B из [набора conformance](https://fate-suite.ffmpeg.org/hevc-conformance/) декодированы тем же способом. A: высота 1080, CTU 64, MinCb 8, нулевые поля окна. B: 2560×1600, MinCb 8 и CTU 64. Тем самым проверена конкретная конфигурация с неполным последним рядом CTU. Полный дамп результатов — reports/stage7-controls.json. Дополнительная ремультиплексация A в MP4 показала риск сравнения «первого кадра»: при искусственном задании частоты и стандартном edit list его хеш отличался; с -use_editlist 0 исходный и выходной хеши первого кадра совпали (76debd80aca2c67ea3166dfbe4f143e91cc393f0be024ea223d12dc3f37271ff). Для сравнений оригиналов сверять PTS и содержимое, а не только номер кадра.
+We decoded the A and B FFmpeg FATE streams (Main_422_10_A_RExt_Sony_1.bin and its B counterpart) from the [conformance suite](https://fate-suite.ffmpeg.org/hevc-conformance/) the same way. A has height 1080, CTU 64, MinCb 8 and zero window offsets. B has dimensions 2560×1600, MinCb 8 and CTU 64. This verifies a configuration with a partial final row of CTUs. Full results are in reports/stage7-controls.json. Remuxing A into MP4 exposed a potential first-frame comparison error. With an artificially specified rate and the default edit list, the first frame hash differed. With -use_editlist 0, input and output first-frame hashes matched (76debd80aca2c67ea3166dfbe4f143e91cc393f0be024ea223d12dc3f37271ff). When comparing originals, check PTS and content as well as frame index.
 
-## Новый предел и его применение
+## Height constraint and its implications
 
-[H.265, раздел 7.4.3.2.1](https://www.itu.int/rec/T-REC-H.265): размеры картинки SPS кратны MinCbSizeY. Для 4:2:2 вертикальная единица conformance window равна одной строке яркости, горизонтальная — двум отсчётам. Целевое 2732 не кратно даже 8. При MinCb 8 минимальная кодируемая высота 2736, видимая 2732 после исключения суммарно четырёх строк (например bottom_offset=4). Для MinCb 16 также 2736, для 32 — 2752 и 20 строк. При CTU 64 поверхность с целыми CTU могла бы иметь 2752 строки независимо от выбора 2736 в SPS; физический stride/выделенная память не описаны этой формулой. Все значения условны: MinCb R5 C на целевом режиме не измерен. Level 6.0 из этапа 6 остаётся нижней границей по площади. 4096×2732 соответствует точному половинному масштабу номинальной фотогеометрии; отношение приблизительно 3:2.
+Under [H.265 section 7.4.3.2.1](https://www.itu.int/rec/T-REC-H.265), SPS picture dimensions are multiples of MinCbSizeY. For 4:2:2 the vertical conformance-window unit is one luma line and the horizontal unit is two samples. The target height of 2732 is not divisible by 8. With MinCb 8 the smallest coded height is 2736, leaving 2732 visible lines after cropping four lines in total (e.g. bottom_offset=4). MinCb 16 also yields 2736. MinCb 32 gives 2752 with 20 lines cropped. With CTU 64, a surface allocated in whole CTUs could have 2752 lines even with an SPS height of 2736. This arithmetic cannot establish physical stride or allocated memory. These figures are conditional because MinCb has not been measured for the target R5 C mode. Stage 6's Level 6.0 remains the lower bound by area. 4096×2732 is exactly half the nominal still dimensions on each axis, approximately 3:2.
 
-В MP4 нет основания вводить новый тип контейнера: в проверенной реализации hvc1/hvcC переносят параметрические наборы. В новом профиле должны согласовываться SPS, размеры sample entry, отображение трека, SAR/clean aperture при наличии, временные таблицы и гамма. Стандартный контейнер не доказывает принятие нового профиля мультиплексором Canon. У R5 C штатная таблица связывает выбранный sensor mode с перечислением выходных размеров, включая 8K HEVC 4:2:2; жёсткая таблица в двоичном коде и предел высоты между режимами не найдены. Из 8K режима следует достижимость по отдельности его ширины и высоты в этой комбинации, но не возможность независимо задавать два параметра.
+The tested hvc1/hvcC implementation carries parameter sets in ordinary MP4. A new profile must keep the SPS, sample-entry dimensions, track presentation, SAR/clean aperture when present, timing tables and gamma consistent. The standard container cannot establish that Canon's muxer will accept the profile. The R5 C's documented mode table maps each sensor mode to listed output dimensions, including 8K HEVC 4:2:2. We have found neither a fixed table in executable code nor a height limit between stock modes. Stock 8K establishes that the camera accepts its width and height together in that configuration. Independent selection of those parameters remains unverified.
 
-## Статус поиска оригиналов и кода
+## Search for originals and executable code
 
-[Авторский пример R6 III](https://www.youtube.com/watch?v=oQvVeYE63YU) описывает 24p и CLog2; доступный транскод не раскрывает камерный SPS. [Официальный перечень режимов](https://cam.start.canon/en/C022/manual/html/UG-04_Shooting_0090.html) подтверждает 6912×4608 и 4:2:2 10 бит, но не даёт полей конкретного клипа. [Подборка R5 C](https://www.youtube.com/watch?v=9XKUqI9frB8) ранее вела на отключённый Dropbox. Дополнительно проверено описание [VR180 Hugh Hou](https://www.youtube.com/watch?v=2GW7nb47rB4): автор описывает исходники RAW LT. [Canon Quick Start](https://www.usa.canon.com/bin/canon/downloadasset?path=%2Fcontent%2Fdam%2Fcanon-assets%2Fproduct-assets%2FCameras%2Fcinema-eos-cameras%2Fcinema-eos%2Feos-r5-c%2Fresources%2FEOS_R5_C_Quick-Start_Guide_Video.pdf) подтверждает 8K HEVC 4:2:2 до 30p; VPS/SPS/PPS, tier, crop, реальная временная шкала, цвет и различия относительно штатного 4K на этой модели остаются неизмеренными.
+The [R6 III creator's example](https://www.youtube.com/watch?v=oQvVeYE63YU) describes 24p and CLog2. Its available transcode does not reveal the camera SPS. The [official mode list](https://cam.start.canon/en/C022/manual/html/UG-04_Shooting_0090.html) confirms 6912×4608 and 4:2:2 10-bit without specifying individual clip fields. An [R5 C sample collection](https://www.youtube.com/watch?v=9XKUqI9frB8) previously linked to a disabled Dropbox folder. We also checked [Hugh Hou's VR180 description](https://www.youtube.com/watch?v=2GW7nb47rB4), which describes RAW LT source files. The [Canon Quick Start guide](https://www.usa.canon.com/bin/canon/downloadasset?path=%2Fcontent%2Fdam%2Fcanon-assets%2Fproduct-assets%2FCameras%2Fcinema-eos-cameras%2Fcinema-eos%2Feos-r5-c%2Fresources%2FEOS_R5_C_Quick-Start_Guide_Video.pdf) confirms 8K HEVC 4:2:2 up to 30p. VPS/SPS/PPS, tier, crop, actual timing, color and differences from stock 4K remain unmeasured on this model.
 
-Поиск по VSD18, DIGIC X, Cinema EOS и карте окон не дал нового входа к исполняемому коду. Нужен разрешённый модуль Video Mode именно R5 C 1.1.3.1 с известной привязкой к сборке и адресному пространству либо независимо воспроизводимый вход/выход декодера. Вопрос сообществу, не отправлен: “Is there a shareable build-specific symbol map or verified module digest for the EOS R5 C 1.1.3.1 Cinema EOS video pipeline, and how was the Video Mode attribution validated?” Автоматически повторять проверки FIR без нового входа нецелесообразно.
+Searching for VSD18, DIGIC X, Cinema EOS and window maps yielded no new route to executable code. We need an authorized R5 C 1.1.3.1 Video Mode module linked to a known build and address space, or an independently reproducible decoder input/output pair. Unsent question for the community: “Is there a shareable build-specific symbol map or verified module digest for the EOS R5 C 1.1.3.1 Cinema EOS video pipeline, and how was the Video Mode attribution validated?” Repeating FIR checks without new input has little value.
 
-## Последовательность проверок после появления данных
+## Test sequence once evidence becomes available
 
-| Этап | Необходимый доступ | Критерий | Риск ложного вывода |
+| Stage | Required access | Acceptance criterion | Risk of a false conclusion |
 |---|---|---|---|
-| A. Окно | Привязанное к режиму описание сенсора и последовательность исходных кадров | Дополнительные строки видят новые детали при той же ширине; уникальные кадры при 24000/1001 или 24 | Оптический угол изменён объективом, коррекцией или стабилизацией; фотосерия заканчивается заполнением буфера |
-| B. Вход ISP | Известные границы, stride и формат захваченной поверхности, эталон до обработки | Верх и низ видны в последовательных полных буферах без пропуска строк | Padding, black rows или переполнение ошибочно приняты за сигнал |
-| C. Масштабатор | Источник и выход одного кадра и конфигурация ISP | Сохранено полное поле, номинальные координаты уменьшаются вдвое до 4096×2732; проверка по мишени | Фиксированный crop 4320 до ресайза или вертикальное растяжение |
-| D. Кодер | Выходная поверхность и валидный профиль R5 C | Декодированные 4096×2732, 4:2:2/10, корректный SPS crop, размер строки и ограничение уровня | Дополнение строк попадает в изображение, кодер принимает только штатные поверхности |
-| E. Запись | Оригинальный MP4, настройки Custom Picture, тестовая шкала и статичная сцена | SPS/hvcC и кадр согласованы, CLog3 подтверждён шкалой или привязанными метаданными; проверены PTS/DTS, пропуски, стабильность и угол по фото | LUT мониторинга, MP4 edit list или VUI ошибочно трактуются как свойство сенсора |
+| A. Window | A mode-specific sensor description and a sequence of original frames | Additional lines show new detail at the same width, with unique frames at 24000/1001 or 24 fps | Lens, correction or stabilization changes the optical field. A still burst ends when the buffer fills. |
+| B. ISP input | Known bounds, stride and format of a captured surface, plus a pre-processing reference | Top and bottom remain visible in consecutive full buffers with no skipped lines | Padding, black rows or overflow may look like valid signal. |
+| C. Scaler | Source and output for the same frame and the ISP configuration | A target confirms full field coverage and nominal coordinates halved to 4096×2732 | A fixed 4320-line crop precedes resizing, or the image stretches vertically. |
+| D. Encoder | Output surface and a valid R5 C profile | Decoded 4096×2732, 4:2:2/10-bit, correct SPS crop, row size and level constraint | Padding lines enter the image or the encoder accepts only stock surfaces. |
+| E. Recording | Original MP4, Custom Picture settings, test chart and fixed scene | SPS/hvcC agree with the decoded frame. A chart or associated metadata confirms CLog3. Check PTS/DTS, dropped frames, stability and field of view against a still. | Monitoring LUT, MP4 edit list or VUI may be misinterpreted as a sensor property. |
 
-Неизвестные общие звенья — адрес/семантика окна и передача полной высоты в ISP. RAW может наблюдать часть тракта до масштабатора, но сам также требует поддержки нестандартной высоты. Указанные проверки на аппаратуре не выполнялись.
+Both paths still lack the address and meaning of the window configuration and evidence that the full height reaches the ISP. RAW may expose part of the path before scaling but also needs support for a nonstandard height. None of these checks was run on hardware.
 
-## Воспроизведение
+## Reproduction
 
-Python 3.11+, ffmpeg и ffprobe с trace_headers. Из корня проекта:
+From the project root, use Python 3.11+, ffmpeg and ffprobe with trace_headers support:
 ```sh
 mkdir -p /tmp/og7
 for sample in A B; do
@@ -55,4 +55,4 @@ for clip in A_0006C043H260222_211632NZ_CANON A_0006C039H251103_110330IM_CANON; d
 done
 python tools/hevc_geometry.py /tmp/og7/{A,B}.bin /tmp/og7/*.prefix
 ```
-Анализатор предназначен для первого доступного набора параметров и кадра, проверяет первый видеопоток и требует 4:2:2. Для полного оригинала SHA-256 относится ко всему переданному файлу; для диапазона — только к локальным байтам. Отчёты не включают бинарные оригиналы.
+The analyzer checks the first video stream, uses the first available parameter set and frame, and requires 4:2:2. SHA-256 covers the entire file supplied locally, which may be a full original or a downloaded range. The reports contain no original binary clips.
